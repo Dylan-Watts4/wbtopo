@@ -1,0 +1,261 @@
+{
+  "tool": "wbtopo",
+  "version": "0.1",
+  "host": {
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "is_wsl": true
+  },
+  "hybrid_flag": false,
+  "cpus": [
+    {
+      "cpu": 0,
+      "pin_ok": true,
+      "apic_id": 0,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 1,
+      "pin_ok": true,
+      "apic_id": 1,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 2,
+      "pin_ok": true,
+      "apic_id": 2,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 3,
+      "pin_ok": true,
+      "apic_id": 3,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 4,
+      "pin_ok": true,
+      "apic_id": 4,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 5,
+      "pin_ok": true,
+      "apic_id": 5,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 6,
+      "pin_ok": true,
+      "apic_id": 6,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 7,
+      "pin_ok": true,
+      "apic_id": 7,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 8,
+      "pin_ok": true,
+      "apic_id": 8,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 9,
+      "pin_ok": true,
+      "apic_id": 9,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 10,
+      "pin_ok": true,
+      "apic_id": 10,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 11,
+      "pin_ok": true,
+      "apic_id": 11,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 12,
+      "pin_ok": true,
+      "apic_id": 12,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 13,
+      "pin_ok": true,
+      "apic_id": 13,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 14,
+      "pin_ok": true,
+      "apic_id": 14,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 15,
+      "pin_ok": true,
+      "apic_id": 15,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 16,
+      "pin_ok": true,
+      "apic_id": 16,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 17,
+      "pin_ok": true,
+      "apic_id": 17,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 18,
+      "pin_ok": true,
+      "apic_id": 18,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 19,
+      "pin_ok": true,
+      "apic_id": 19,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 20,
+      "pin_ok": true,
+      "apic_id": 20,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 21,
+      "pin_ok": true,
+      "apic_id": 21,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 22,
+      "pin_ok": true,
+      "apic_id": 22,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    },
+    {
+      "cpu": 23,
+      "pin_ok": true,
+      "apic_id": 23,
+      "cpuid_type": "unknown",
+      "cpuid_type_raw": "0x00",
+      "sysfs_type": "missing",
+      "siblings": 2,
+      "max_khz": -1
+    }
+  ],
+  "summary": {
+    "logical_cpus": 24,
+    "p_threads": 0,
+    "e_threads": 0,
+    "unknown": 24,
+    "pin_failures": 0,
+    "cpuid_sysfs_disagreements": 0,
+    "verdict": "hybrid_hidden",
+    "notes": "hybrid flag clear; CPUID core type not exposed (likely masked by WSL2/Hyper-V; try native Linux)"
+  }
+}

@@ -1,0 +1,12 @@
+wbtopo
+*.exe
+/out*.json
+kat/kat_compute
+kat/kat_memory
+__pycache__/
+.pytest_cache/
+*.pyc
+.cursor/
+.ruff_cache/
+.venv/
+*.egg-info/

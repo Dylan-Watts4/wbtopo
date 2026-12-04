@@ -1,0 +1,139 @@
+# Workload list for the Python 3.15 JIT on/off case study.
+# Except startup, iteration_count is frozen from the scout pass in RUNBOOK.md
+# and scout_median_seconds is that scout's median. Those medians size the
+# workloads. They are not a three-session result. startup stays UNMEASURED.
+# No timed session of the three-session protocol is stored in this repository.
+#
+# pinned_python stays empty in the repository. Before a session, set it to the
+# absolute path of the pinned interpreter, or export PY315_PYTHON. Do not commit
+# a home-directory path.
+#
+# Allowed substitutes, and only if a primary cannot be sized or fails to import,
+# frozen before session 1: chaos, go, hexiom, nqueens, pyflate, scimark
+# (one scimark kernel). Do not add network, template, or docs workloads.
+
+pyperformance_tag = "1.14.0"
+pyperformance_commit = "2ab96f98f98274d07ebfdfd66e4f021723179706"
+pinned_python = ""
+target_window_seconds = [1.0, 3.0]
+
+[[workload]]
+name = "nbody"
+kind = "python"
+order = 1
+driver = "case_studies/py315_jit/workloads/nbody.py"
+iteration_count = 520000
+iteration_count_status = "frozen"
+iteration_count_meaning = "advance() steps in one bench_nbody call (loops=1, reference=sun). Upstream DEFAULT_ITERATIONS is 20000."
+scout_median_seconds = 1.363
+exempt_from_sizing = false
+
+[[workload]]
+name = "richards"
+kind = "python"
+order = 2
+driver = "case_studies/py315_jit/workloads/richards.py"
+iteration_count = 80
+iteration_count_status = "frozen"
+iteration_count_meaning = "iterations passed to Richards.run. Upstream bench_func calls run(1); the scout changes this count."
+scout_median_seconds = 1.985
+exempt_from_sizing = false
+
+[[workload]]
+name = "spectral_norm"
+kind = "python"
+order = 3
+driver = "case_studies/py315_jit/workloads/spectral_norm.py"
+iteration_count = 29
+iteration_count_status = "frozen"
+iteration_count_meaning = "repeats of the upstream bench_spectral_norm body. DEFAULT_N stays 130."
+scout_median_seconds = 1.396
+exempt_from_sizing = false
+
+[[workload]]
+name = "raytrace"
+kind = "python"
+order = 4
+driver = "case_studies/py315_jit/workloads/raytrace.py"
+iteration_count = 11
+iteration_count_status = "frozen"
+iteration_count_meaning = "renders at the upstream default 100x100. The driver never passes a PPM filename."
+scout_median_seconds = 1.682
+exempt_from_sizing = false
+
+[[workload]]
+name = "deltablue"
+kind = "python"
+order = 5
+driver = "case_studies/py315_jit/workloads/deltablue.py"
+iteration_count = 1150
+iteration_count_status = "frozen"
+iteration_count_meaning = "repeats of delta_blue(100), the upstream bench_func argument."
+scout_median_seconds = 1.977
+exempt_from_sizing = false
+
+[[workload]]
+name = "float"
+kind = "python"
+order = 6
+driver = "case_studies/py315_jit/workloads/float.py"
+iteration_count = 3000000
+iteration_count_status = "frozen"
+iteration_count_meaning = "point count passed to benchmark(). Upstream POINTS is 100000."
+scout_median_seconds = 1.860
+exempt_from_sizing = false
+
+[[workload]]
+name = "crypto_pyaes"
+kind = "python"
+order = 7
+driver = "case_studies/py315_jit/workloads/crypto_pyaes.py"
+iteration_count = 27
+iteration_count_status = "frozen"
+iteration_count_meaning = "encrypt/decrypt loops. pyaes 1.6.1 is vendored; it is the kernel's pinned requirement, not a substitute workload."
+scout_median_seconds = 1.226
+exempt_from_sizing = false
+
+[[workload]]
+name = "fannkuch"
+kind = "python"
+order = 8
+driver = "case_studies/py315_jit/workloads/fannkuch.py"
+iteration_count = 9
+iteration_count_status = "frozen"
+iteration_count_meaning = "repeats of fannkuch(9), the upstream DEFAULT_ARG. The argument 9 is not the scout knob."
+scout_median_seconds = 1.762
+exempt_from_sizing = false
+
+[[workload]]
+name = "json_loads"
+kind = "c"
+order = 9
+driver = "case_studies/py315_jit/workloads/json_loads.py"
+iteration_count = 5000
+iteration_count_status = "frozen"
+iteration_count_meaning = "repeats of bench_json_loads. The function already performs the upstream 20 loads per object. pyperf inner_loops only divides pyperf's own report and is not applied again."
+scout_median_seconds = 1.541
+exempt_from_sizing = false
+
+[[workload]]
+name = "regex_v8"
+kind = "c"
+order = 10
+driver = "case_studies/py315_jit/workloads/regex_v8.py"
+iteration_count = 130
+iteration_count_status = "frozen"
+iteration_count_meaning = "repeats of the twelve upstream regex blocks."
+scout_median_seconds = 1.893
+exempt_from_sizing = false
+
+[[workload]]
+name = "startup"
+kind = "startup"
+order = 11
+driver = ""
+command = ["-c", "pass"]
+iteration_count_status = "not_applicable"
+iteration_count_meaning = "No iteration count. python -c pass is the startup case and is exempt from the 1-3 s window. Do not pad it."
+scout_median_seconds = "UNMEASURED"
+exempt_from_sizing = true

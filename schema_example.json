@@ -1,0 +1,20 @@
+{
+  "tool": "wbtopo",
+  "version": "0.1",
+  "host": { "kernel": "6.8.0-example", "is_wsl": false },
+  "hybrid_flag": true,
+  "cpus": [
+    { "cpu": 0, "pin_ok": true, "apic_id": 0, "cpuid_type": "P", "cpuid_type_raw": "0x40", "sysfs_type": "P", "siblings": 2, "max_khz": 5200000 },
+    { "cpu": 16, "pin_ok": true, "apic_id": 32, "cpuid_type": "E", "cpuid_type_raw": "0x20", "sysfs_type": "E", "siblings": 1, "max_khz": 3900000 }
+  ],
+  "summary": {
+    "logical_cpus": 24,
+    "p_threads": 16,
+    "e_threads": 8,
+    "unknown": 0,
+    "pin_failures": 0,
+    "cpuid_sysfs_disagreements": 0,
+    "verdict": "hybrid_visible",
+    "notes": "EXAMPLE VALUES ONLY"
+  }
+}

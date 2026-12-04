@@ -1,0 +1,22 @@
+{
+  "tool": "wbtopo",
+  "version": "0.1",
+  "host": { "kernel": "7.0.0-43-generic", "is_wsl": false },
+  "hybrid_flag": false,
+  "cpus": [
+    { "cpu": 0, "pin_ok": true, "apic_id": 0, "cpuid_type": "unknown", "cpuid_type_raw": "0x00", "sysfs_type": "missing", "siblings": 1, "max_khz": 2100000 },
+    { "cpu": 1, "pin_ok": true, "apic_id": 1, "cpuid_type": "unknown", "cpuid_type_raw": "0x00", "sysfs_type": "missing", "siblings": 1, "max_khz": 2100000 },
+    { "cpu": 2, "pin_ok": true, "apic_id": 2, "cpuid_type": "unknown", "cpuid_type_raw": "0x00", "sysfs_type": "missing", "siblings": 1, "max_khz": 2100000 },
+    { "cpu": 3, "pin_ok": true, "apic_id": 3, "cpuid_type": "unknown", "cpuid_type_raw": "0x00", "sysfs_type": "missing", "siblings": 1, "max_khz": 2100000 }
+  ],
+  "summary": {
+    "logical_cpus": 4,
+    "p_threads": 0,
+    "e_threads": 0,
+    "unknown": 4,
+    "pin_failures": 0,
+    "cpuid_sysfs_disagreements": 0,
+    "verdict": "hybrid_hidden",
+    "notes": "hybrid flag clear; CPUID core type not exposed"
+  }
+}

@@ -1,0 +1,14 @@
+Sparse vendor of the kernels named by case_studies/py315_jit/workloads.toml.
+
+source: https://github.com/python/pyperformance
+tag: 1.14.0
+commit: 2ab96f98f98274d07ebfdfd66e4f021723179706
+licence: COPYING (MIT). Individual kernels keep the copyright headers they shipped with.
+
+Files are the upstream run_benchmark.py for each kernel, unmodified, plus
+bm_crypto_pyaes/requirements.txt which pins pyaes==1.6.1. That library is
+vendored at third_party/pyaes-1.6.1 with its own licence. No other
+pyperformance benchmark is included.
+
+The workload drivers do not execute these files as __main__, so they do not
+construct pyperf.Runner. Nothing in this directory is a measurement.

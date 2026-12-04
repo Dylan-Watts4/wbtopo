@@ -1,0 +1,7 @@
+pyaes 1.6.1, the version named by
+third_party/pyperformance/pyperformance/data-files/benchmarks/bm_crypto_pyaes/requirements.txt
+at pyperformance tag 1.14.0 (commit 2ab96f98f98274d07ebfdfd66e4f021723179706).
+
+Licence: LICENSE.txt (MIT).
+The package is the PyPI sdist pyaes-1.6.1, the pyaes/ directory only.
+Not a measurement.
